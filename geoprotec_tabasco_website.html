@@ -1,0 +1,341 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Geoprotec Tabasco — Soluciones en Geosintéticos</title>
+  <meta name="description" content="Geoprotec Tabasco: Proteger el terreno es asegurar el futuro. Soluciones en geomembranas, geotextiles y obras geotécnicas." />
+  <style>
+    :root{
+      --brand-1:#0b5d5d; /* deep teal */
+      --brand-2:#0ea5a5; /* teal */
+      --accent:#f59e0b; /* amber accent */
+      --muted:#6b7280;
+      --card:#ffffff;
+      --glass: rgba(255,255,255,0.65);
+      font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;background:linear-gradient(180deg,#f3faf9 0,#eefcfb 60%);color:#052f2f;line-height:1.45}
+    header{backdrop-filter: blur(6px);position:sticky;top:0;z-index:40;background:linear-gradient(180deg, rgba(255,255,255,0.85), rgba(255,255,255,0.6));border-bottom:1px solid rgba(10,10,10,0.03)}
+    .container{max-width:1100px;margin:0 auto;padding:24px}
+    .brand{display:flex;align-items:center;gap:14px}
+    .logo{width:62px;height:62px;border-radius:12px;background:linear-gradient(135deg,var(--brand-1),var(--brand-2));display:flex;align-items:center;justify-content:center;color:white;font-weight:700;font-size:18px}
+    nav{margin-left:auto}
+    nav a{margin-left:16px;text-decoration:none;color:var(--brand-1);font-weight:600}
+    .hero{display:grid;grid-template-columns:1fr;gap:18px;padding:48px 0}
+    .hero-inner{display:flex;gap:28px;align-items:center}
+    .hero h1{font-size:32px;margin:0}
+    .subtitle{color:var(--muted);margin-top:8px}
+    .cta-row{margin-top:18px;display:flex;gap:12px}
+    .btn{padding:12px 18px;border-radius:10px;border:0;font-weight:700;cursor:pointer}
+    .btn-primary{background:var(--brand-1);color:white}
+    .btn-ghost{background:transparent;border:2px solid var(--brand-1);color:var(--brand-1)}
+    .grid-3{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
+    .card{background:var(--card);padding:18px;border-radius:12px;box-shadow:0 6px 18px rgba(6,38,38,0.06)}
+    .services .icon{width:48px;height:48px;border-radius:10px;background:linear-gradient(135deg,var(--brand-2),var(--brand-1));color:white;display:flex;align-items:center;justify-content:center;font-weight:800}
+    .projects .thumb{height:160px;background:#e6f6f6;border-radius:8px;display:flex;align-items:center;justify-content:center;color:var(--muted);font-weight:700}
+    section{padding:32px 0}
+    footer{padding:28px 0;background:#042b2b;color:#e6fffe}
+    .contact-form input,.contact-form textarea{width:100%;padding:10px;border-radius:8px;border:1px solid #d1eaea;margin-top:8px}
+    .small{font-size:13px;color:var(--muted)}
+    .catalog table{width:100%;border-collapse:collapse}
+    .catalog th,.catalog td{padding:10px;border-bottom:1px solid #eef6f6;text-align:left}
+    .quote-result{background:linear-gradient(180deg, rgba(14,165,165,0.06), rgba(11,93,93,0.03));padding:12px;border-radius:8px;margin-top:12px}
+    @media(min-width:900px){.hero{grid-template-columns:1fr 420px}.hero h1{font-size:40px}}
+  </style>
+</head>
+<body>
+<div class="logo-container">
+  <img src="/mnt/data/ChatGPT Image 20 nov 2025, 12_14_47.png" alt="Logo GeoProtec Tabasco" class="logo-img" />
+  <img src="/mnt/data/ChatGPT Image 20 nov 2025, 12_21_41.png" alt="Logo Proteger el Terreno" class="logo-img" />
+</div>
+
+  <!--
+    Archivo: geoprotec_tabasco_website.html
+    Instrucciones rápidas:
+    - Reemplaza las imágenes "assets/..." por tus propias imágenes o sube las que quieras usar.
+    - Para poner el logo real cambia el contenido dentro de <div class="logo"> o sustituye por <img src="ruta/logo.png">.
+    - El formulario de contacto usa mailto: por simplicidad. Para formulario real, conecta a tu backend o servicio (Formspree, Netlify Forms, etc.).
+    - Si quieres que genere un ZIP con imágenes, o subir a Netlify/Vercel, dímelo.
+  -->
+
+  <header>
+    <div class="container" style="display:flex;align-items:center;">
+      <div class="brand">
+        <div class="logo">GT</div>
+        <div>
+          <div style="font-weight:800">Geoprotec Tabasco</div>
+          <div class="small">Soluciones en Geosintéticos</div>
+        </div>
+      </div>
+      <nav>
+        <a href="#inicio">Inicio</a>
+        <a href="#servicios">Servicios</a>
+        <a href="#proyectos">Proyectos</a>
+        <a href="#catalogo">Catálogo</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="inicio" class="hero">
+      <div>
+        <div class="hero-inner">
+          <div>
+            <h1>Geoprotec Tabasco<br><span style="color:var(--accent);">Proteger el terreno es asegurar el futuro</span></h1>
+            <p class="subtitle">Suministro e instalación de geomembranas, geotextiles, geoceldas y soluciones geotécnicas para obra civil, drenaje, contención y reparaciones.</p>
+            <div class="cta-row">
+              <button class="btn btn-primary" onclick="document.getElementById('contacto').scrollIntoView({behavior:'smooth'})">Solicitar cotización</button>
+              <button class="btn btn-ghost" onclick="document.getElementById('catalogo').scrollIntoView({behavior:'smooth'})">Ver catálogo</button>
+            </div>
+            <p class="small" style="margin-top:12px">Teléfono: +52 999 000 0000 · Correo: contacto@geoprotectabasco.mx</p>
+          </div>
+        </div>
+      </div>
+      <div class="card">
+        <h3 style="margin:0 0 8px 0">Calculadora rápida de cotización</h3>
+        <p class="small">Ingresa medidas y selecciona producto para obtener precio estimado.</p>
+        <div style="margin-top:10px">
+          <label class="small">Producto</label>
+          <select id="product" style="width:100%;padding:8px;border-radius:8px;margin-top:6px">
+            <option value='{"name":"Geomembrana 1.5 mm","price":305}'>Geomembrana 1.5 mm — $305 MXN/m²</option>
+            <option value='{"name":"Geotextil 400 g/m²","price":120}'>Geotextil 400 g/m² — $120 MXN/m²</option>
+            <option value='{"name":"Geomalla reforzada","price":85}'>Geomalla reforzada — $85 MXN/m²</option>
+          </select>
+          <label class="small" style="margin-top:8px;display:block">Área (m²)</label>
+          <input id="area" type="number" min="1" value="200" />
+          <label class="small" style="margin-top:8px;display:block">Costo de mano de obra por m² (MXN)</label>
+          <input id="labor" type="number" min="0" value="150" />
+          <label class="small" style="margin-top:8px;display:block">Margen de ganancia (%)</label>
+          <input id="margin" type="number" min="0" value="30" />
+          <button class="btn btn-primary" style="margin-top:12px" onclick="calculateQuote()">Calcular</button>
+          <div id="quoteResult" class="quote-result" style="display:none"></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="servicios">
+      <h2>Servicios</h2>
+      <p class="small">Ofrecemos soluciones integrales, desde suministro hasta instalación y supervisión técnica.</p>
+      <div class="grid-3 services" style="margin-top:12px">
+        <div class="card">
+          <div style="display:flex;gap:12px;align-items:center">
+            <div class="icon">G</div>
+            <div>
+              <strong> Suministro de Geomembranas</strong>
+              <div class="small">Geomembranas HDPE y LLDPE hasta 2 mm para estanques, rellenos y obras de contención.</div>
+            </div>
+          </div>
+        </div>
+        <div class="card">
+          <div style="display:flex;gap:12px;align-items:center">
+            <div class="icon">T</div>
+            <div>
+              <strong> Geotextiles & Geomallas</strong>
+              <div class="small">Geotextiles de filtración, separación y protección; geomallas para refuerzo y estabilización.</div>
+            </div>
+          </div>
+        </div>
+        <div class="card">
+          <div style="display:flex;gap:12px;align-items:center">
+            <div class="icon">I</div>
+            <div>
+              <strong> Instalación y Supervisión</strong>
+              <div class="small">Equipos y técnicos certificados para instalación, soldadura en sitio y control de calidad.</div>
+            </div>
+          </div>
+        </div>
+        <div class="card">
+          <div style="display:flex;gap:12px;align-items:center">
+            <div class="icon">P</div>
+            <div>
+              <strong> Proyectos a Medida</strong>
+              <div class="small">Diseño y dimensionamiento para obras hidráulicas, rellenos sanitarios y control de erosión.</div>
+            </div>
+          </div>
+        </div>
+        <div class="card">
+          <div style="display:flex;gap:12px;align-items:center">
+            <div class="icon">M</div>
+            <div>
+              <strong> Mantenimiento y Reparación</strong>
+              <div class="small">Evaluación, reparación de geomembranas y recuperación de impermeabilizaciones existentes.</div>
+            </div>
+          </div>
+        </div>
+        <div class="card">
+          <div style="display:flex;gap:12px;align-items:center">
+            <div class="icon">E</div>
+            <div>
+              <strong> Estudios Geotécnicos</strong>
+              <div class="small">Asesoría técnica, ensayos y recomendaciones para selección de materiales y prácticas de construcción.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="proyectos" class="projects">
+      <h2>Proyectos recientes</h2>
+      <p class="small">Ejemplos de obra — imágenes de muestra. Reemplaza las miniaturas por fotos de tus proyectos.</p>
+      <div class="grid-3" style="margin-top:12px">
+        <div class="card">
+          <div class="thumb">Foto - Liner de estanque</div>
+          <strong style="display:block;margin-top:8px">Estanque de almacenamiento - Centro</strong>
+          <div class="small">Superficie: 5,000 m² · Material: Geomembrana 1.5 mm</div>
+        </div>
+        <div class="card">
+          <div class="thumb">Foto - Reforzamiento</div>
+          <strong style="display:block;margin-top:8px">Refuerzo de talud</strong>
+          <div class="small">Geoceldas y geotextil para estabilización</div>
+        </div>
+        <div class="card">
+          <div class="thumb">Foto - Instalación</div>
+          <strong style="display:block;margin-top:8px">Instalación en relleno</strong>
+          <div class="small">Control de calidad y pruebas de soldadura</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="catalogo" class="catalog">
+      <h2>Catálogo de productos</h2>
+      <p class="small">Precios de referencia — solicitar cotización formal para obra.</p>
+      <div class="card" style="margin-top:12px">
+        <table>
+          <thead>
+            <tr><th>Producto</th><th>Descripción</th><th>Precio (MXN/m²)</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Geomembrana 1.5 mm</td><td>HDPE resistente UV — uso en estanques y rellenos</td><td>$305</td></tr>
+            <tr><td>Geotextil 400 g/m²</td><td>Filtración y separación</td><td>$120</td></tr>
+            <tr><td>Geomalla reforzada</td><td>Refuerzo de suelos y contenciones</td><td>$85</td></tr>
+            <tr><td>Geomembrana 2.0 mm</td><td>Mayor resistencia para aplicaciones exigentes</td><td>$420</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="contacto">
+      <h2>Contacto</h2>
+      <div style="display:grid;grid-template-columns:1fr;gap:16px">
+        <div class="card">
+          <strong>Oficina</strong>
+          <p class="small">Cunduacán, Tabasco · Atención a obra y despacho en todo el sureste</p>
+          <p class="small">Tel: +52 999 000 0000 · Email: contacto@geoprotectabasco.mx</p>
+          <div style="margin-top:12px">
+            <strong>Horario</strong>
+            <div class="small">Lunes - Viernes: 8:00 - 17:00</div>
+          </div>
+        </div>
+
+        <div class="card contact-form">
+          <form onsubmit="sendContact(event)">
+            <label class="small">Nombre</label>
+            <input id="cname" required />
+            <label class="small">Empresa</label>
+            <input id="ccompany" />
+            <label class="small">Correo</label>
+            <input id="cemail" type="email" required />
+            <label class="small">Teléfono</label>
+            <input id="cphone" />
+            <label class="small">Mensaje</label>
+            <textarea id="cmessage" rows="4" required></textarea>
+            <button class="btn btn-primary" style="margin-top:8px" type="submit">Enviar mensaje</button>
+          </form>
+          <div id="contactStatus" class="small" style="margin-top:8px"></div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="container" style="display:flex;justify-content:space-between;align-items:center">
+      <div>
+        <div style="font-weight:800">Geoprotec Tabasco</div>
+        <div class="small">Proteger el terreno es asegurar el futuro</div>
+      </div>
+      <div class="small">© 2025 Geoprotec Tabasco · Todos los derechos reservados</div>
+    </div>
+  </footer>
+
+  <script>
+    function calculateQuote(){
+      const product = JSON.parse(document.getElementById('product').value);
+      const area = Number(document.getElementById('area').value) || 0;
+      const labor = Number(document.getElementById('labor').value) || 0;
+      const margin = Number(document.getElementById('margin').value) || 0;
+
+      // Step-by-step compute
+      const materialCost = product.price * area;
+      const laborCost = labor * area;
+      const subtotal = materialCost + laborCost;
+      const profit = subtotal * (margin/100);
+      const total = subtotal + profit;
+      const perMeter = (total/area) || 0;
+
+      const html = `
+        <div><strong>Producto:</strong> ${product.name}</div>
+        <div><strong>Área:</strong> ${area} m²</div>
+        <div><strong>Costo material:</strong> $${materialCost.toFixed(2)} MXN</div>
+        <div><strong>Costo mano de obra:</strong> $${laborCost.toFixed(2)} MXN</div>
+        <div><strong>Subtotal:</strong> $${subtotal.toFixed(2)} MXN</div>
+        <div><strong>Margen (${margin}%):</strong> $${profit.toFixed(2)} MXN</div>
+        <div style="margin-top:6px"><strong>Total estimado:</strong> $${total.toFixed(2)} MXN</div>
+        <div class="small">Precio estimado por m²: $${perMeter.toFixed(2)} MXN</div>
+        <div style="margin-top:8px"><button class='btn btn-ghost' onclick='downloadQuote(${area}, ${product.price}, ${labor}, ${margin})'>Descargar cotización (PDF)</button></div>
+      `;
+
+      const result = document.getElementById('quoteResult');
+      result.innerHTML = html;
+      result.style.display = 'block';
+    }
+
+    function sendContact(e){
+      e.preventDefault();
+      const name = document.getElementById('cname').value;
+      const email = document.getElementById('cemail').value;
+      const message = document.getElementById('cmessage').value;
+      // For now we'll open the user's email client via mailto as a quick solution
+      const subject = encodeURIComponent('Contacto desde web - ' + name);
+      const body = encodeURIComponent('Nombre: '+name+'\nCorreo: '+email+'\nMensaje:\n'+message);
+      window.location.href = `mailto:contacto@geoprotectabasco.mx?subject=${subject}&body=${body}`;
+      document.getElementById('contactStatus').textContent = 'Se abrió su cliente de correo para enviar el mensaje. Si no aparece, por favor escriba a contacto@geoprotectabasco.mx';
+    }
+
+    function downloadQuote(area, materialPrice, labor, margin){
+      // Simple HTML-based "PDF" generator using a new window print — works offline without backend
+      const prodIndex = document.getElementById('product');
+      const product = JSON.parse(prodIndex.value);
+      const materialCost = product.price * area;
+      const laborCost = labor * area;
+      const subtotal = materialCost + laborCost;
+      const profit = subtotal * (margin/100);
+      const total = subtotal + profit;
+
+      const html = `
+        <html><head><meta charset='utf-8'><title>Cotización - Geoprotec Tabasco</title>
+        <style>body{font-family:Arial;padding:24px;color:#062626}h2{color:#0b5d5d}</style></head>
+        <body>
+          <h2>Geoprotec Tabasco - Cotización</h2>
+          <p>Producto: ${product.name}</p>
+          <p>Área: ${area} m²</p>
+          <p>Costo material: $${materialCost.toFixed(2)} MXN</p>
+          <p>Costo mano de obra: $${laborCost.toFixed(2)} MXN</p>
+          <p>Subtotal: $${subtotal.toFixed(2)} MXN</p>
+          <p>Margen (${margin}%): $${profit.toFixed(2)} MXN</p>
+          <h3>Total estimado: $${total.toFixed(2)} MXN</h3>
+          <p>Contacto: contacto@geoprotectabasco.mx · Tel: +52 999 000 0000</p>
+        </body></html>
+      `;
+
+      const w = window.open('','_blank');
+      w.document.write(html);
+      w.document.close();
+      w.print();
+    }
+  </script>
+</body>
+</html>
